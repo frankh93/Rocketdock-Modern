@@ -1,8 +1,8 @@
 # RocketDock Modern
 
-*Old-school dock, new-school swagger.*
-
 A [Windhawk](https://windhawk.net/) mod that brings [RocketDock](https://punklabs.com/) up to date on Windows 11.
+
+![RocketDock Modern preview](rocketdock-modern-preview.png)
 
 ## Features
 
