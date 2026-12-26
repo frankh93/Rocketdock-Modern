@@ -1,6 +1,6 @@
 # RocketDock Modern
 
-A [Windhawk](https://windhawk.net/) mod that brings [RocketDock](https://punklabs.com/) up to date on Windows 11.
+A [Windhawk](https://windhawk.net/) mod that brings [RocketDock](https://punklabs.com/) up to date.
 
 ![RocketDock Modern preview](rocketdock-modern-preview.png)
 
