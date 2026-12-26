@@ -2,7 +2,7 @@
 // @id              rocketdock-modern
 // @name            RocketDock Modern
 // @description     Keeps RocketDock visible on Show Desktop, gives its settings windows a Windows 11 look, and backs up its settings
-// @version         0.19
+// @version         1.0
 // @author          Frankh93
 // @include         RocketDock.exe
 // @architecture    x86
