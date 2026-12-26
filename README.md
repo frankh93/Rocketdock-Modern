@@ -6,7 +6,7 @@ A [Windhawk](https://windhawk.net/) mod that brings [RocketDock](https://punklab
 
 ## Features
 
-- **Stays on Show Desktop:** Win+D and the taskbar's "Show desktop" corner no longer hide your dock. While the desktop is focused, the dock is shown above other windows.
+- **Stays on Show Desktop:** Win+D and the taskbar's "Show desktop" corner no longer hide your dock.
 - **Windows 11 settings windows:** Segoe UI Variable font, rounded buttons, modern check boxes, radio buttons, sliders and tabs, and an icon sidebar, all using your accent color.
 - **Light and dark mode:** follow Windows or pick one yourself.
 - **Settings backup:** optionally save your settings and icon list to a file you can take to another PC.
@@ -53,7 +53,7 @@ While backup is on, it's also restored automatically if RocketDock has no settin
 
 ## Known limitations
 
-- Clicking the desktop also brings the dock above other windows, until you focus another window.
+- If Explorer crashes or restarts, you may need to restart RocketDock.
 - File open and save dialogs stay light, even in dark mode.
 
 ## Reporting a visual glitch
