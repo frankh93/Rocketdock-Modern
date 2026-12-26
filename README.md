@@ -1,0 +1,58 @@
+# RocketDock Modern
+
+*Old-school dock, new-school swagger.*
+
+A [Windhawk](https://windhawk.net/) mod that brings [RocketDock](https://punklabs.com/) up to date on Windows 11.
+
+## Features
+
+- **Stays on Show Desktop:** Win+D and the taskbar's "Show desktop" corner no longer hide your dock.
+- **Windows 11 settings windows:** Segoe UI Variable font, rounded buttons, modern check boxes, radio buttons, sliders and tabs, and an icon sidebar, all using your accent color.
+- **Light and dark mode:** follow Windows or pick one yourself.
+- **Settings backup:** your settings and icon list are saved automatically to a file you can take to another PC.
+
+## Requirements
+
+- Windows 11
+- [Windhawk](https://windhawk.net/)
+- RocketDock
+
+## Installation
+
+1. Open Windhawk and choose **Create a New Mod**.
+2. Replace the template code with the contents of [`rocketdock-modern.wh.cpp`](rocketdock-modern.wh.cpp).
+3. Click **Compile Mod**, then make sure the mod is enabled.
+4. Restart RocketDock.
+
+## Settings
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| Theme | Follow Windows | Follow Windows, Light or Dark |
+| Back up dock settings to a file | On | Saves your settings to `rocketdock-settings.ini`. Also needed for restoring |
+| Backup folder | `Documents\RocketDock` | Where the backup is saved |
+| Restore | Off | Loads the backup when RocketDock starts. No new backups are saved while on |
+
+## Backup and restore
+
+For backups to stay up to date, turn off RocketDock's **portable INI** option.
+
+The backup holds your settings and icon list, **not** your icon or skin files, so copy those separately. The previous backup is kept as `rocketdock-settings.ini.bak`.
+
+To restore on a new PC:
+
+1. Quit RocketDock and copy `rocketdock-settings.ini` into the backup folder.
+2. Turn on **Restore** in the mod settings and save.
+3. Start RocketDock.
+4. Turn **Restore** off.
+
+If RocketDock has no settings in the registry yet, the backup is restored automatically.
+
+## Known limitations
+
+- If Explorer crashes or restarts, you may need to restart RocketDock.
+- File open and save dialogs stay light, even in dark mode.
+
+## Reporting a visual glitch
+
+If part of a settings window still looks old, enable mod logging in Windhawk, open that window and include the log lines starting with `class=` in your issue.
