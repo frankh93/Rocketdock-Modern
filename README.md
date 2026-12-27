@@ -53,7 +53,7 @@ While backup is on, it's also restored automatically if RocketDock has no settin
 
 ## Known limitations
 
-- If Explorer crashes or restarts, you may need to restart RocketDock.
+- The dock may flicker briefly as the desktop appears on Show Desktop.
 - File open and save dialogs stay light, even in dark mode.
 
 ## Reporting a visual glitch
